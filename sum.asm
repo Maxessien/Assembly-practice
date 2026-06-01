@@ -3,7 +3,7 @@ section .data
     sum dd 0
     array_len dd 20
 
-section .text
+section .textD
     global _start
 
 _start:
